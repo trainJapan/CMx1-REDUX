@@ -41,6 +41,8 @@ This is a patcher. It reads your own original exe and writes a new file (exe) ne
 
 Your original exe is never changed. Nothing is downloaded, no registry entries are changed.
 
+This mod has not been tested in multiplayer (except hotseat) and was created first and foremost as a modification for single-player. If you play multiplayer, most likely both players need the mod installed.
+
 
 ## How to use
 
