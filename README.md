@@ -1,20 +1,17 @@
-<img width="500" alt="banner" src="https://github.com/user-attachments/assets/2e39e4b1-7aff-4b34-ab66-16099db95911" />
+<img width="500" alt="banner" src="https://github.com/user-attachments/assets/06ccd6f2-3479-49c8-8a36-97043d154fa9" />
 
-# CMx1-REDUX
- 
-**Combat Mission Redux** | [Download](../../releases/latest)
- 
-For the first three classic Combat Mission games (CMx1): *Afrika Korps*, *Barbarossa to Berlin* and *Beyond Overlord* (GOG versions).
 
-This mod was created as a love letter to the CMx1 games, which are, in my opinion, still the best tactical WW2 wargames ever from a pure gameplay perspective.
+[Download](../../releases/latest)
+ 
+Unofficial patch for the first three Combat Mission games (CMx1): *Afrika Korps*, *Barbarossa to Berlin* and *Beyond Overlord* (GOG versions). Requires your own legal copy.
+
+This unofficial modification was created as a love letter to the CMx1 games, which are, in my opinion, still the best tactical WW2 wargames ever from a pure gameplay perspective.
 
 This modification should be compatible with most other mods, since they usually only change bitmap or sound files.
 
-I know SNEG GAMES released updated CMx1 versions on Steam, but they seem to be unavailable in some countries, unlike the GOG versions. This mod also has a few features that the SNEG GAMES versions do not have, as far as I know.
-
-<img width="32%" alt="screenshot2" src="https://github.com/user-attachments/assets/58366730-6c65-4235-a3d7-fbbaa57e4cf9" />
-<img width="32%" alt="screenshot3" src="https://github.com/user-attachments/assets/512e766d-7777-4236-bc61-5443905e81f0" />
-<img width="32%" alt="screenshot1" src="https://github.com/user-attachments/assets/80affa8b-dbb4-4d47-bea4-147463addb71" />
+<img width="32%" alt="screenshot2" src="https://github.com/user-attachments/assets/88159b7d-29c9-4ba2-99c5-fb7b276fcbcb" />
+<img width="32%" alt="screenshot3" src="https://github.com/user-attachments/assets/9fd25b21-1ab0-4074-a927-6641543ea14b" />
+<img width="32%" alt="screenshot1" src="https://github.com/user-attachments/assets/5fde7572-3b0b-4a4f-8506-bc56f0c32712" />
 
 
 ## Features
@@ -37,8 +34,10 @@ Various improvements to the defending AI, and especially the attacking AI. The A
 
 
 ## What this is
- 
-A patcher. It does **not** contain any game exe files or original game code. It reads your own original exe and writes a new file (exe) next to it, in the game folder.
+
+This is a free, unofficial community patch. It is not made, endorsed or supported by Battlefront, Slitherine or GOG. Contains no game files. Requires your own legal copy of the game.
+
+This is a patcher. It reads your own original exe and writes a new file (exe) next to it, in the game folder.
 
 Your original exe is never changed. Nothing is downloaded, no registry entries are changed.
 
