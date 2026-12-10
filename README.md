@@ -3,7 +3,7 @@
 
 [Download](../../releases/latest)
  
-Unofficial patch for the first three Combat Mission games (CMx1): *Afrika Korps*, *Barbarossa to Berlin* and *Beyond Overlord* (GOG versions). Requires your own legal copy.
+Unofficial patch for the first three Combat Mission games (CMx1): *Afrika Korps*, *Barbarossa to Berlin* and *Beyond Overlord* (GOG versions/Windows). Requires your own legal copy.
 
 This was created as a love letter to the CMx1 games, which are, in my opinion, still the best tactical WW2 wargames ever from a pure gameplay perspective.
 
@@ -41,7 +41,7 @@ This is a patcher. It reads your own original exe and writes a new file (exe) ne
 
 Your original exe is never changed. Nothing is downloaded, no registry entries are changed.
 
-Tested on Windows; macOS (Wine) and Linux are untested (the GOG versions of the CMx1 games are Windows-only according to their GOG store pages).
+Tested on Windows; macOS (Wine) and Linux are untested (the GOG versions of the CMx1 games are Windows-only according to their store pages).
 
 This modification has not been tested in multiplayer (except hotseat) and was created first and foremost as a modification for single-player. If you play multiplayer, most likely both players need the mod installed.
 
